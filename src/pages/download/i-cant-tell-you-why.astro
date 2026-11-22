@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const pageTitle = "Download: I Can't Tell You Why – Guitar Arrangement";
+const description = "Hier kannst du dein gekauftes Arrangement herunterladen.";
+---
+
+<BaseLayout
+  pageTitle={pageTitle}
+  description={description}
+  ogType="article"
+  bodyAttributes={{
+    "data-product-id": "BMW-001",
+    "data-price": "7.95",
+  }}
+>
+  <h1>Dein Download</h1>
+
+  <p>Danke für deinen Kauf! Hier kannst du dein Arrangement herunterladen.</p>
+
+  <h2>Download</h2>
+
+  <ul>
+    <li>
+      <a
+        href="https://drive.google.com/uc?export=download&id=1Lf7Jk_R7XbfKEgBCr0Z1VytPSqeMYszF"
+        class="cta-button"
+        download
+        class="cta-button"
+      >
+        📄 I Can't Tell You Why - E-Guitar
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://drive.google.com/uc?export=download&id=1IsJgsUHUhmLK6I7kyFs8WWxf-qBXTbPU"
+        class="cta-button"
+        download
+        class="cta-button"
+      >
+        📄 I Can't Tell You Why - E-Guitar Solo
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://drive.google.com/uc?export=download&id=14Yf3pvg9czTRZC0p67eTBSz_jLx-bPyw"
+        class="cta-button"
+        download
+        class="cta-button"
+      >
+        📄 I Can't Tell You Why - Fender Rhodes Noten
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://drive.google.com/uc?export=download&id=1LDDxTA2FrpgsbUx9i-HJD0uyYo918NUE"
+        class="cta-button"
+        download
+        class="cta-button"
+      >
+        📄 I Can't Tell You Why - Bass
+      </a>
+    </li>
+    <li>
+      <a
+        href="https://drive.google.com/uc?export=download&id=1l3OYqe1oWFcwreVLDa_0qGls7vXRpTlu"
+        class="cta-button"
+        download
+        class="cta-button"
+      >
+        📄 I Can't Tell You Why - Drums Noten
+      </a>
+    </li>
+  </ul>
+
+  <h2>Hinweise</h2>
+
+  <ul>
+    <li>Einmal gekauft – dauerhaft verfügbar</li>
+    <li>Keine Abo-Falle</li>
+    <li>Nur für dich persönlich lizenziert</li>
+  </ul>
+
+  <script src="/scripts/purchase.js" defer></script>
+</BaseLayout>

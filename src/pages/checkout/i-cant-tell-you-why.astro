@@ -1,0 +1,137 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ProductPage from "../../components/ProductPage.astro";
+import { getPageUrl } from "../../utils/getPageUrl.js";
+
+const pageTitle = "I Can't Tell You Why – Eagles (Guitar Arrangement)";
+const heading = "I Can't Tell You Why – Eagles (Guitar Arrangement)";
+const description =
+  "Gitarren-Arrangement für das Stück zu 'I Can't Tell You Why'. Vollständig ausgearbeitete Gitarren-Noten mit Gesangsmelodie. Nach erfolgreicher Zahlung erhältst du sofort Zugriff auf den Download.";
+const keywords =
+  "I Can't Tell You Why, Eagles, Guitar Arrangement, Gitarren Tabs, PDF Download";
+const pageUrl = getPageUrl(Astro);
+const returnUrl =
+  "https://www.musicstudio-ziebart.de/download/i-cant-tell-you-why/";
+const productId = "ICYW-001";
+const price = "7.95";
+
+const ogImage =
+  "https://www.musicstudio-ziebart.de/bilder/i_cant_tell_you_why_preview.png";
+
+const contentHtml = `
+  <br />
+
+  <div class="video-container-wrapper">
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/Odcn6qk94bs"
+        title="I Can't Tell You Why – Eagles"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        ></iframe>
+    </div>
+  </div>
+
+  <p class="pdf-download">
+    <a
+      href="https://drive.google.com/file/d/1KsfQ9Nw4Acq3hBpoFUGHrvSmfkYdxrK2/preview"
+      class="normal-links"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ⬇ Noten Vorschau
+    </a>
+  </p>
+  
+  <p><strong>Vollständig ausgearbeitetes Gitarren-Arrangement zum sofortigen Download.</strong></p>
+  <p>Enthält alle wichtigen Stimmen: Guitar, Gesangsmelodie passend zur bekannten Aufnahme.</p>
+  <p>Du erhältst sofort nach Kauf Zugriff auf die Gitarren Tabs als PDF-Datei.</p>
+  <p>Kein Versand physischer Produkte.</p>
+
+  <p>Kein vereinfachtes Tutorial, sondern eine vollständige, spielbare Transkription des Originals.</p>
+  <ul>
+    <li>Guitar Noten & Tabs</li>
+    <li>Gesangsmelodie</li>
+    <li>Guitar Solo</li>
+    <li>E-Piano Noten</li>
+    <li>Bass Noten</li>
+    <li>Schlagzeugnoten</li>
+  </ul>
+  <p>
+    Dieses Arrangement ist ein vollständiges, spielbares Gesamtwerk des Songs.
+    Ideal zum Üben, Spielen im Unterricht oder als Band Arrangment.
+  </p>
+  <p>
+    Keine vereinfachte Lernversion, sondern ein ausführlich ausgearbeitetes Arrangement für Gitarristen.
+  </p>
+
+  <ul>
+    <li>Sofortiger Download nach Zahlung</li>
+    <li>PDF-Dateien</li>
+    <li>Kein Versand physischer Produkte</li>
+    <li>Einmaliger Kauf, keine Abo-Kosten</li>
+  </ul>
+  
+  <p class="small">
+    Preis: <strong>${price.replace(".", ",")}&nbsp;€</strong> (gemäß § 19 UStG umsatzsteuerfrei)
+  </p>
+  
+  <p>
+    Bei PayPal-Problemen auf dem iPhone bitte die Seite im normalen Safari-Browser öffnen.
+  </p>
+  <p>
+    Falls es Probleme mit dem Download gibt, schreib mir bitte eine kurze
+    E-Mail: <br />
+    <strong>postmaster@musicstudio-ziebart.de</strong>
+  </p>
+
+  <p>
+    <strong>Zahlung per Banküberweisung</strong>
+  </p>
+
+  <p>
+    Sie möchten nicht mit PayPal bezahlen? Kein Problem. Sie können den Kauf auch per Banküberweisung bezahlen.
+  </p>
+
+  <p>
+    Bitte schreiben Sie mir vor dem Kauf eine kurze E-Mail. Ich sende Ihnen anschließend die erforderlichen Zahlungsinformationen zu.
+  </p>
+
+  <p>
+    Nach Eingang der Zahlung erhalten Sie den Download-Link für die PDF-Noten per E-Mail.
+  </p>
+
+  <p>
+    <a href="/kurse/e-gitarre/" class="cta-button">
+      Weitere Gitarrenstücke entdecken
+    </a>
+  </p>
+`;
+---
+
+<BaseLayout
+  pageTitle={pageTitle}
+  description={description}
+  keywords={keywords}
+  href={pageUrl}
+  ogTitle={pageTitle}
+  ogDescription={description}
+  ogUrl={pageUrl}
+  ogImage={ogImage}
+  ogType="product"
+  twitterTitle={pageTitle}
+  twitterDescription={description}
+  twitterUrl={pageUrl}
+>
+  <ProductPage
+    heading={heading}
+    description={description}
+    keywords={keywords}
+    price={price}
+    returnUrl={returnUrl}
+    productId={productId}
+    contentHtml={contentHtml}
+  />
+</BaseLayout>
