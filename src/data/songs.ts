@@ -117,4 +117,5 @@ export const songs = [
   { title: "L'accordeon Triste", url: "/checkout/akkordeon-triste/" },
   { title: "The Pink Panther Theme", url: "/checkout/the-pink-panther/" },
   { title: "Black Magic Woman", url: "/checkout/black-magic-woman/" },
+  { title: "I Can't Tell You Why", url: "/checkout/i-cant-tell-you-why/" },
 ];
