@@ -1,0 +1,53 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const pageTitle = "Download: Wer hat an der Uhr gedreht? – Titel Song aus dem Film 'Pink Panther' (Klavier Arrangement)";
+const description = "Hier kannst du dein gekauftes Arrangement herunterladen.";
+---
+
+<BaseLayout
+  pageTitle={pageTitle}
+  description={description}
+  ogType="article"
+  bodyAttributes={{
+    "data-product-id": "WHADUG-001",
+    "data-price": "5.95"
+  }}
+>
+  <h1>Dein Download</h1>
+
+  <p>Danke für deinen Kauf! Hier kannst du dein Arrangement herunterladen.</p>
+
+  <h2>Download</h2>
+
+  <ul>
+    <li>
+      <a href="https://drive.google.com/uc?export=download&id=1NWYxWA0Q3tSRyYgo3K63BKKMR7LQPBBF"  
+        class="cta-button">
+          📄 Wer hat an der Uhr gedreht? – Titel Song aus dem Film 'Pink Panther' – Klavier Solo Download PDF
+      </a>
+    </li>
+    <li>
+      <a href="https://drive.google.com/uc?export=download&id=1UHtz8MhN6Jsdh7vk7CoqFpclelFFJncB"  
+        class="cta-button">
+          📄 Wer hat an der Uhr gedreht? – Titel Song aus dem Film 'Pink Panther' – Klavier mit Gesang Download PDF
+      </a>
+    </li>
+    <li>
+      <a href="https://drive.google.com/uc?export=download&id=1HeTF8ysPYJu3hm6RiTTEhR4V0LMbAjL3"  
+        class="cta-button">
+          📄 Wer hat an der Uhr gedreht? – Titel Song aus dem Film 'Pink Panther' – Audio
+      </a>
+    </li>
+  </ul>
+
+  <h2>Hinweise</h2>
+
+  <ul>
+    <li>Einmal gekauft – dauerhaft verfügbar</li>
+    <li>Keine Abo-Falle</li>
+    <li>Nur für dich persönlich lizenziert</li>
+  </ul>
+
+  <script src="/scripts/purchase.js" defer></script>
+</BaseLayout>

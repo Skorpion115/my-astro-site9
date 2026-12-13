@@ -103,6 +103,7 @@ export const songs = [
   { title: "Over The Rainbow", url: "/checkout/over-the-rainbow/" },
   { title: "Summertime", url: "/checkout/summertime/" },
   { title: "If I Never Sing Another Song", url: "/checkout/if-i-never-sing-another-song/" },
+  { title: "Wer hat an der Uhr gedreht?", url: "/checkout/wer-hat-an-der-uhr-gedreht/" },
   { title: "Hammond Flip", url: "/checkout/hammond-flip/" },
   { title: "Lullaby In Blue", url: "/checkout/lullaby-in-blue/" },
   { title: "Kleiner Schelm", url: "/checkout/kleiner-schelm/" },

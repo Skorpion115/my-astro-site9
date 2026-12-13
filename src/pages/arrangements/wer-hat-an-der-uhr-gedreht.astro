@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getPageUrl } from "../../utils/getPageUrl.js";
+
+const pageTitle = "Wer hat an der Uhr gedreht? – Titel Song aus dem Film 'Pink Panther' (Klavier Arrangement)";
+const description =
+  "Klavier-Arrangement für fortgeschrittene Anfänger. Enthält typische Improvisationstechniken und praxisnahe Begleitung.";
+const pageUrl = getPageUrl(Astro);
+---
+
+<BaseLayout
+  pageTitle={pageTitle}
+  description={description}
+  href={pageUrl}
+  ogTitle={pageTitle}
+  ogDescription={description}
+  ogUrl={pageUrl}
+  ogType="product"
+>
+  
+
+  <p>
+    "Wer hat an der Uhr gedreht?" ist der Titel Songs vom "Pink Panter" komponiert in den 1973er Jahren. Ich habe das ganze Thema aufgeschrieben. 
+  </p>
+
+  <h2>Inhalt</h2>
+
+  <ul>
+    <li>Noten für Klavier</li>
+    <li>Noten für Klavier und Gesang</li>
+  </ul>
+
+  <h2>Für wen ist das geeignet?</h2>
+
+  <p>
+    Für fortgeschrittene Anfänger und Spieler, die ihren Rhythmus verbessern
+    wollen.
+  </p>
+
+  <h2>Jetzt lernen</h2>
+
+  <p>
+    Hier kannst du das komplette Arrangement herunterladen und sofort spielen.
+  </p>
+
+  <!-- Platzhalter für später: Download / Kauf -->
+  <p>
+    <a href="/checkout/wer-hat-an-der-uhr-gedreht/" class="cta-button">
+      Jetzt kaufen / herunterladen
+    </a>
+  </p>
+</BaseLayout>
