@@ -95,6 +95,7 @@ export const songs = [
   { title: "Circle Of Life", url: "/checkout/circle-of-live/" },
   { title: "Can You Feel The Love Tonight", url: "/checkout/can-you-feel-the-love-tonight/" },
   { title: "She's Not There", url: "/checkout/shes-not-there/" },
+  { title: "Blueberry Hill", url: "/checkout/blueberry-hill/" },
   { title: "Ballade Pour Adeline", url: "/checkout/ballade-pour-adeline/" },
   { title: "Forrest Gump", url: "/checkout/forrest-gump/" },
   { title: "Memory", url: "/checkout/memory/" },

@@ -1,0 +1,128 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ProductPage from "../../components/ProductPage.astro";
+import { getPageUrl } from "../../utils/getPageUrl.js";
+
+const pageTitle = "Blueberry Hill – Fats Domino (Klavierbegleitung + Gesang Arrangement)";
+const heading = "Blueberry Hill – Fats Domino (Klavierbegleitung + Gesang Arrangement)";
+const description = "Sichere Zahlung für das Klavier-Arrangement zu 'Blueberry Hill'. Nach erfolgreicher Zahlung erhältst du sofort Zugriff auf den Download.";
+const keywords = "Blueberry Hill, Fats Domino, Klavier Arrangement, Klavier, PDF Download";
+const pageUrl = getPageUrl(Astro);
+const returnUrl = "https://www.musicstudio-ziebart.de/download/blueberry-hill/";
+const productId = "BH-001";
+const price = "7.95";
+
+//Open-Graph-Bild für diese Produktseite.
+// Wird von Google, Social Media und Merchant Center
+// als Hauptbild für Vorschau und Produktdarstellung verwendet.
+const ogImage = "https://www.musicstudio-ziebart.de/bilder/blueberry-hill_preview.png";
+
+const contentHtml = `
+  <br />
+
+  <p class="pdf-download">
+    <a
+      href="https://drive.google.com/file/d/1zR30ev-EYyS_5OFEQiwHbiSEfCuVZz9-/preview"
+      class="normal-links"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ⬇ Noten Vorschau
+    </a>
+  </p>
+  <p>
+  <a
+    href="https://www.youtube.com/watch?v=bQQCPrwKzdo"
+    class="normal-links"
+    target="_blank"
+    aria-label="YouTube Video zu 'Blueberry Hill' ansehen"
+    rel="noopener"
+  >
+    ▶️ 'Blueberry Hill' – auf YouTube ansehen
+  </a>
+  </p>
+
+  <p><strong>Vollständig ausgearbeitetes Klavier-Arrangement zum sofortigen Download.</strong></p>
+  <p>Enthält alle wichtigen Stimmen: Klavierbegleitung und Gesang – exakt wie man es von der Aufnahme kennt. Ich habe nur das ganze Hauptthema aufgeschrieben.</p>
+  <p>Du erhältst sofort nach Kauf Zugriff auf die Klavier Noten als PDF-Datei.</p>
+  <p>Kein Versand physischer Produkte.</p>
+
+  <p>
+    Keine vereinfachte Lernversion, sondern ein ausführlich ausgearbeitetes Arrangement für Klavier-Spieler.
+  </p>
+  <ul>
+    <li>Klavier und Gesang Noten</li>
+  </ul>
+  <p>
+    Dieses Arrangement ist ein vollständiges, spielbares Gesamtwerk des Songs.
+    Ideal zum Üben, Spielen im Unterricht oder für Band-Arrangements.
+  </p>
+ 
+
+  <ul>
+    <li>Sofortiger Download nach Zahlung</li>
+    <li>PDF-Dateien</li>
+    <li>Kein Versand physischer Produkte</li>
+    <li>Einmaliger Kauf, keine Abo-Kosten</li>
+  </ul>
+  <p class="small">
+    Preis: <strong>${price.replace(".", ",")}&nbsp;€</strong> (gemäß § 19 UStG umsatzsteuerfrei)
+  </p>
+  
+  <p>
+    Bei PayPal-Problemen auf dem iPhone bitte die Seite im normalen Safari-Browser öffnen.
+  </p>
+  <p>
+    Falls es Probleme mit dem Download gibt, schreib mir bitte eine kurze
+    E-Mail: <br />
+    <strong>postmaster@musicstudio-ziebart.de</strong>
+  </p>
+
+  <p>
+    <strong>Zahlung per Banküberweisung</strong>
+  </p>
+
+  <p>
+    Sie möchten nicht mit PayPal bezahlen? Kein Problem. Sie können den Kauf auch per Banküberweisung bezahlen.
+  </p>
+
+  <p>
+    Bitte schreiben Sie mir vor dem Kauf eine kurze E-Mail. Ich sende Ihnen anschließend die erforderlichen Zahlungsinformationen zu.
+  </p>
+
+  <p>
+    Nach Eingang der Zahlung erhalten Sie den Download-Link für die PDF-Noten per E-Mail.
+  </p>
+
+  <p>
+    <a href="/kurse/piano/" class="cta-button">
+      Weitere Klavierstücke entdecken
+    </a>
+  </p>
+`;
+---
+
+<BaseLayout
+  pageTitle={pageTitle}
+  description={description}
+  keywords={keywords}
+  href={pageUrl}
+  ogTitle={pageTitle}
+  ogDescription={description}
+  ogUrl={pageUrl}
+  ogImage={ogImage}
+  ogType="product"
+  twitterTitle={pageTitle}
+  twitterDescription={description}
+  twitterUrl={pageUrl}
+>
+  <ProductPage
+    heading={heading}
+    description={description}
+    keywords={keywords}
+    price={price}
+    productId={productId}
+    returnUrl={returnUrl}
+    contentHtml={contentHtml}
+  />
+</BaseLayout>
