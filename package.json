@@ -9,12 +9,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.120.0",
-    "astro": "^7.4.1",
+    "@supabase/supabase-js": "^2.120.1",
+    "astro": "^7.5.2",
     "xmlbuilder2": "^4.1.0"
   },
   "devDependencies": {
-    "@astrojs/netlify": "^8.2.14"
+    "@astrojs/netlify": "^8.2.15"
   },
   "engines": {
     "node": "24.23.0",
