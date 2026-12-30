@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.120.1",
+    "@supabase/supabase-js": "^2.121.0",
     "astro": "^7.5.5",
     "xmlbuilder2": "^4.1.0"
   },
